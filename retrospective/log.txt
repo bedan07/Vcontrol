@@ -1,0 +1,48 @@
+commit a2d22ba18eb20b86ad9a8a9ca50a4939c2e3cae2
+Merge: c66ace7 81e2f26
+Author: Angel <angeledu0311@gmail.com>
+Date:   Mon Jul 7 19:52:15 2025 -0500
+
+    Merges branch 'Test' into Working. Resolves README.md conflict
+
+commit c66ace73c85c9b189ec291942601aa1b8baa3e57
+Author: Angel <angeledu0311@gmail.com>
+Date:   Mon Jul 7 19:35:48 2025 -0500
+
+    Adds the Git version number to the README.md file on the Working branch
+
+commit 81e2f265fb1a9b446147cd7acf13203c276801fa
+Author: Angel <angeledu0311@gmail.com>
+Date:   Mon Jul 7 19:14:08 2025 -0500
+
+    Adds my Student ID (line 95) to README.md
+
+commit 5e600273a22af3aab859001b1827585e40fdfa61
+Author: Angel <angeledu0311@gmail.com>
+Date:   Mon Jul 7 18:37:42 2025 -0500
+
+    Changes the first paragraph to be more concise.
+
+commit 5d39ad03665141c3964c09ded506de2575f3775a
+Author: Angel <angeledu0311@gmail.com>
+Date:   Mon Jul 7 18:28:34 2025 -0500
+
+    Fixes spelling error on the first paragraph
+
+commit a8d178b509d5041dc35ed11f573ab57bce558653
+Author: Angel <angeledu0311@gmail.com>
+Date:   Mon Jul 7 15:31:53 2025 -0500
+
+    Changes the first paragraph to make it more concise
+
+commit 194e1b48597d51a13e257693e74da80d2882b5c7
+Author: matt.alexander8 <matt@twocom.com>
+Date:   Thu Aug 24 14:47:21 2023 -0400
+
+    Added intial project
+
+commit 959a15aab3bfa9f105acbbf5d66930b053d28249
+Author: Matt Alexander <matt@twocom.com>
+Date:   Thu Aug 24 17:21:16 2023 +0000
+
+    Initial commit

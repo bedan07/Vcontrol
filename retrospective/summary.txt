@@ -1,0 +1,18 @@
+A merge conflict occurred in the README.md when I tried merging the Test branch into the Working branch. 
+Both branches had modifications (student ID on test, and the Git version on Working)
+Git showed a message saying 'Automatic merge failed' with conflict markers in README.md
+I fixed this by combining the content in Visual Studio Code, there was a small GUI
+offerring solutions, and I simply chose to accept both changes, which combined both sets of changes
+I staged the file and completed the merger. I pushed the updated Working branch to Gitlab.
+
+The three changes I made in part C, 
+
+changes made in 
+about.html   -- Changes the first paragraph to make it more concise.
+    ("We are who we are and we do what we do. We want to do what you need done. 
+    -> We are proud of what we do, and we are here to help.)
+teamm.html -- Changes the first paragraph to fix spelling error 
+    (peopele->people)
+services.html -- Changes the first paragraph to be more concise 
+    ("We perform many services with what we do. When you in need of something, we want to deliver 
+    -> We offer a wide range of services and are here to deliver when you need us.")
